@@ -6,7 +6,12 @@
     <!-- Informations de base -->
     <key>CFBundleDevelopmentRegion</key>
     <string>$(DEVELOPMENT_LANGUAGE)</string>
-    <key>CFBundleDisplayName</key>
+    <key>CFBundleLocalizations</key>
+	<array>
+		<string>fr</string>
+		<string>en</string>
+	</array>
+	<key>CFBundleDisplayName</key>
     <string>Index Canada</string>
     <key>CFBundleExecutable</key>
     <string>$(EXECUTABLE_NAME)</string>
